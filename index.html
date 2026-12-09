@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joshua Ogunlade</title>
+<meta name="description" content="Joshua Ogunlade: GNSS positioning and autonomous navigation for mobile robots. Master's student at Beihang University, looking for a PhD position.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+
+<!-- Icon set (stroke icons, drawn inline so nothing loads from outside) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.3 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.7 16 2.5a13.4 13.4 0 0 0-7 0C6.3.7 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.8c0 5.4 3.3 6.6 6.4 7A3.4 3.4 0 0 0 9 18.1V22"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></symbol>
+  <symbol id="i-lab" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.6 18.9A1.4 1.4 0 0 0 5.8 21h12.4a1.4 1.4 0 0 0 1.2-2.1L14 9V3"/><path d="M7 15h10"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></symbol>
+</svg>
+
+
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="#home" class="logo">Joshua</a>
+    <div class="nav-menu" id="nav-menu">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#news" class="nav-link">News</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#competitions" class="nav-link">Awards</a>
+      <a href="#journey" class="nav-link">Journey</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <div class="nav-btns">
+      <button class="icon-btn" id="theme" aria-label="Switch light or dark theme"><svg class="ic"><use href="#i-moon"/></svg></button>
+      <button class="icon-btn menu-btn" id="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HOME ============ -->
+<section class="home section" id="home">
+  <div class="home-grid container">
+    <img class="portrait" src="assets/img/profile.jpg" alt="Joshua Ogunlade">
+
+    <div class="home-text">
+      <h1>Hi, I'm Joshua</h1>
+      <p class="home-sub">GNSS &amp; Robot Navigation Researcher</p>
+      <p>I am a master's student in Information and Communication Engineering at Beihang University, supervised by <a href="https://shi.buaa.edu.cn/AHMEDWasiuAkande/en/index.htm">Dr. Wasiu Akande Ahmed</a>. I am currently a robot navigation intern at LIESMARS, Wuhan University, under <a href="https://www.jianzhuhuai.com/">Dr. Jianzhu Huai</a>.</p>
+      <p>My research interests are GNSS positioning, embodied AI and autonomous navigation, particularly how robots can navigate reliably where satellite signals are weak or unavailable.</p>
+      <p>Before this, I received my B.Eng. in Electrical and Electronics Engineering (First-Class Honours) from the University of Ilorin, Nigeria. I am looking for a PhD position starting in 2027.</p>
+      <div class="reach">
+        <a href="mailto:joshuaogunlade1@gmail.com" aria-label="Email" title="Email"><svg class="ic"><use href="#i-mail"/></svg></a>
+        <a href="https://www.linkedin.com/in/joshogunlade" aria-label="LinkedIn" title="LinkedIn"><svg class="ic"><use href="#i-in"/></svg></a>
+        <a href="https://github.com/Jorshuare" aria-label="GitHub" title="GitHub"><svg class="ic"><use href="#i-gh"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWS ============
+     Papers and competitions only (no project updates). Newest first, one line each. -->
+<section class="section" id="news">
+  <h2 class="title">Recent news</h2>
+  <ul class="container news">
+    <li><time>Nov 2026</time><span>Submitted and presented my first-author conference paper, "Mapless Indoor Navigation for Skid-Steer Robot Using Depth Camera and Spatially-Enhanced Recurrent Memory", as an oral talk at UPINLBS 2026, Hefei.</span></li>
+    <li><time>Nov 2026</time><span>Our co-authored paper "Stereo Visual Navigation with Spatially Enhanced Recurrent Memory" was presented at UPINLBS 2026.</span></li>
+    <li><time>Oct 2026</time><span>Competed in the Rescue Robot Competition for Disaster Response in Guangzhou.</span></li>
+    <li><time>Sep 2026</time><span>Our work on machine learning for GNSS positioning in autonomous vehicles was presented at Research Frontiers and Open Issues in Aerospace Information.</span></li>
+    <li><time>2024</time><span>First runner-up, Research Poster Competition.</span></li>
+  </ul>
+</section>
+
+<!-- ============ PROJECTS ============
+     Each entry: small figure, title, authors and venue (papers only), links, two or three sentences, tools line. -->
+<section class="section" id="projects">
+  <h2 class="title">Projects</h2>
+  <div class="container">
+  <h3 class="group">Research</h3>
+  <div class="entries">
+    <article class="entry">
+      <img src="assets/img/gimbal.jpg" alt="The two-axis pan-tilt gimbal with its servo controller" loading="lazy">
+      <div>
+        <h3>Active Perception for Mapless Robot Navigation</h3>
+        <p class="venue"><em>Ongoing research</em>, LIESMARS, Wuhan University, 2026</p>
+        <p>Should a robot also decide where to look? I put the depth camera on a pan-tilt gimbal and am teaching the navigation policy to aim it while it drives. The hardware is built and training is under way.</p>
+        <p class="tools">Isaac Lab · PPO · Teacher-student distillation (DAgger) · ROS 2 · Gazebo · Serial bus servos</p>
+      </div>
+    </article>
+    <article class="entry">
+      <img class="fig" src="assets/img/nlos-macro-f1.png" alt="Bar chart of macro-F1 for four published detectors on three unseen Hong Kong drives" loading="lazy">
+      <div>
+        <h3>Generalisation and Positioning Performance of Machine Learning-Based GNSS NLOS Detection Methods in Urban Environments</h3>
+        <p class="authors"><b>J. O. Ogunlade</b>, W. A. Ahmed, et al.</p>
+        <p class="venue"><em>Manuscript in preparation</em> (master's thesis, part I), 2026</p>
+        <p class="links"><a href="https://github.com/Jorshuare/gnss_nlos_benchmark">code</a></p>
+        <p>Tall buildings reflect satellite signals and throw off positioning. We tested four published machine-learning detectors of these reflected signals on cities they were not trained on. By ROC AUC, none ranked signals better than logistic regression. Removing the flagged satellites and weighting the rest by signal strength cut position error by a further 28–33% on unseen Hong Kong drives.</p>
+        <p class="tools">Python · XGBoost · FCNN · LSTM · pyrtklib · UrbanNav</p>
+      </div>
+    </article>
+    <article class="entry">
+      <img class="fig" src="assets/img/paper-upinlbs-envs.jpg" alt="Training terrain, dead-end test and Gazebo warehouse and office environments" loading="lazy">
+      <div>
+        <h3>Mapless Indoor Navigation for Skid-Steer Robot Using Depth Camera and Spatially-Enhanced Recurrent Memory</h3>
+        <p class="authors"><b>J. O. Ogunlade</b>, J. Huai, G. Fu</p>
+        <p class="venue"><em>UPINLBS 2026</em>, Hefei, China (oral)</p>
+        <p class="links"><a href="https://github.com/Jorshuare/sru-navigation-scoutmini">code</a> / <a href="#"><mark class="todo">video</mark></a></p>
+        <p>Introduces mapless navigation for a skid-steer robot that sees only through one depth camera. A recurrent spatial memory lets it escape dead ends where memory-free policies get stuck (90% success on unseen terrain), and it runs on ROS&nbsp;2 without retraining.</p>
+        <p class="tools">Isaac Lab · PPO · PyTorch · ROS 2 · Gazebo · Jetson AGX Orin · ZED 2</p>
+      </div>
+    </article>
+    <article class="entry">
+      <img class="fig" src="assets/img/stereo-pathways.png" alt="Two ways to connect stereo images to a navigation policy: adapted RAFT-Stereo features, or reconstructed depth" loading="lazy">
+      <div>
+        <h3>Stereo Visual Navigation with Spatially Enhanced Recurrent Memory</h3>
+        <p class="authors">G. Fu, J. Huai, <b>J. O. Ogunlade</b></p>
+        <p class="venue"><em>UPINLBS 2026</em>, Hefei, China</p>
+        <p>Can a robot navigate from a stereo network's internal features instead of a depth image? In simulation, a policy trained on these features reached the goal in 52% of trials, against 33% when estimated depth was fed to a depth-trained policy. The features could not simply replace depth in an already trained policy, so the policy has to learn with them.</p>
+        <p class="tools">Isaac Lab · PPO · RAFT-Stereo · Spatially-Enhanced Recurrent Units</p>
+      </div>
+    </article>
+    <article class="entry">
+      <img class="fig" src="assets/img/bds-architecture.png" alt="Pipeline: 15 features from RTKLIB uncertainty, satellite count and signal quality feed tree-based classifiers that output the probability a BeiDou fix is not reliable" loading="lazy">
+      <div>
+        <h3><a href="https://github.com/Jorshuare/BDS-Positioning-Reliability-for-Disaster-Response-using-Artificial-Intelligence">BeiDou Positioning Reliability Assessment Using AI for Disaster Response</a></h3>
+        <p class="venue"><em>Summer school team project</em>, IGSS2026, Wuhan University, June 2026</p>
+        <p class="links"><a href="https://github.com/Jorshuare/BDS-Positioning-Reliability-for-Disaster-Response-using-Artificial-Intelligence">code</a></p>
+        <p>Can a rescue robot tell when its BeiDou position is wrong? Our team trained classifiers that flag unreliable fixes. Adding one urban training sequence lifted detection of unsafe moments from about 50% to about 90%.</p>
+        <p class="tools">Python · RTKLIB · RINEX · Random Forest · LightGBM</p>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="group">Course projects</h3>
+  <div class="entries">
+    <article class="entry">
+      <img src="assets/img/course-cislunar.jpg" alt="Earth-Moon transfer orbits in the mission-planning app" loading="lazy">
+      <div>
+        <h3>AI-Based Fast Cislunar Trajectory Generation</h3>
+        <p class="authors">J. S. Ojerinde, <b>J. O. Ogunlade</b>, A.-S. Fadlan</p>
+        <p class="venue"><em>AI-Based: Artificial Intelligence and Advanced Large Models</em>, Beihang University, June 2026</p>
+        <p>Plans Earth–Moon spacecraft transfers in under a second instead of minutes: a graph neural network constrained by the physics of the three-body problem, inside a web planning tool with automatic safety checks. About 100× faster than classical optimisation, with under 2% error in fuel cost.</p>
+        <p class="tools">GNN · Physics-informed NN · RAG · ReAct agent · INT8 quantisation</p>
+      </div>
+    </article>
+
+    <article class="entry">
+      <img class="fig" src="assets/img/course-gnssir.jpg" alt="GNSS reflectometry setup and Sub-Saharan study area" loading="lazy">
+      <div>
+        <h3>Statistical Modeling of GNSS Interferometric Reflectometry for Soil Moisture Estimation in Sub-Saharan Africa</h3>
+        <p class="authors">J. S. Ojerinde, <b>J. O. Ogunlade</b>, N. N. Jahan</p>
+        <p class="venue"><em>Probability and Statistics</em>, Beihang University, January 2026</p>
+        <p>Uses satellite signals reflected off the ground, measured from space, to estimate soil moisture across Sub-Saharan Africa: a low-cost way to watch for drought. Our model explains 72% of the variation and agrees with NASA's SMAP satellite (r = 0.79).</p>
+        <p class="tools">Python · CYGNSS · Regression · Hypothesis testing · SMAP validation</p>
+      </div>
+    </article>
+  </div>
+  </div>
+</section>
+
+<!-- ============ COMPETITIONS & AWARDS ============ -->
+<section class="section" id="competitions">
+  <h2 class="title">Competitions &amp; Awards</h2>
+  <div class="container">
+  <div class="entries">
+    <article class="entry">
+      <img src="assets/gallery/rescue-robot-2026-robot.jpg" alt="Our rescue robot at the competition" loading="lazy">
+      <div>
+        <h3>Rescue Robot Competition for Disaster Response, Guangzhou</h3>
+        <p class="venue"><em>Navigation developer</em>, Team 10, September–October 2026</p>
+        <p class="links"><a href="assets/docs/SRU-Tape_Project_Report.pdf">report</a> / <a href="#"><mark class="todo">video</mark></a></p>
+        <p>The competition tasked teams with building a rescue robot that follows a tape through smoke, finds heated dummies and keeps working in a hot room. I designed a learned policy for the tape-following task, in which the robot follows a broken yellow-and-black caution tape around obstacles, and trained it in simulation. I also helped set up the robot, which taught me how the whole system works together.</p>
+        <p class="tools">Isaac Lab · PPO · ROS 2 Jazzy · Gazebo · FAST-LIO2 · OpenCV · ONNX Runtime · RealSense D435i · RoboSense Airy LiDAR · Scout Mini</p>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="group">Awards and honours</h3>
+  <ul class="news">
+    <li><time>2026</time><span>Excellence Award, International GeoInformatics Summer School (IGSS2026), Wuhan University</span></li>
+    <li><time>2025</time><span>Beihang University Foreign Student Scholarship</span></li>
+    <li><time>2024</time><span>Chancellor's Award of Recognition for First Class Graduates, University of Ilorin</span></li>
+    <li><time>2021–24</time><span>MTN Foundation Science and Technology Scholarship</span></li>
+  </ul>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============
+     Rows alternate sides: content in the first <div> sits left of the line, in the last <div> right of it. -->
+<section class="section" id="journey">
+  <h2 class="title">Journey</h2>
+  <div class="container">
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="edu" role="tab" aria-selected="true"><svg class="ic big"><use href="#i-cap"/></svg>Education</button>
+      <button class="tab" data-tab="res" role="tab" aria-selected="false"><svg class="ic big"><use href="#i-lab"/></svg>Research</button>
+      <button class="tab" data-tab="work" role="tab" aria-selected="false"><svg class="ic big"><use href="#i-bag"/></svg>Teaching</button>
+    </div>
+
+    <div class="timeline on" id="edu">
+      <div class="tl"><div><h3>Master's, Information and Communication Engineering</h3><span>Beihang University, Hangzhou, China</span><small><svg class="ic"><use href="#i-cal"/></svg>Aug 2025 – Jun 2027 (expected)</small></div><i></i><div></div></div>
+      <div class="tl"><div></div><i></i><div><h3>B.Eng., Electrical and Electronics Engineering</h3><span>University of Ilorin, Nigeria</span><span class="more">First-class honours</span><small><svg class="ic"><use href="#i-cal"/></svg>Oct 2018 – Oct 2024</small></div></div>
+      <div class="tl"><div><h3>Software Engineering Programme</h3><span>ALX Africa</span><small><svg class="ic"><use href="#i-cal"/></svg>2023</small></div><i></i><div></div></div>
+    </div>
+
+    <div class="timeline" id="res">
+      <div class="tl"><div><h3>Robotics Navigation Intern</h3><span>LIESMARS State Key Lab, Wuhan University</span><span class="more">Supervisor: Dr. Jianzhu Huai</span><small><svg class="ic"><use href="#i-cal"/></svg>Jul 2026 – present</small></div><i></i><div></div></div>
+      <div class="tl"><div></div><i></i><div><h3>Graduate Researcher, GNSS &amp; ML for Autonomous Vehicles</h3><span>Beihang University</span><span class="more">Supervisor: Dr. Wasiu Akande Ahmed</span><small><svg class="ic"><use href="#i-cal"/></svg>Dec 2025 – present</small></div></div>
+      <div class="tl"><div><h3>Graduate Independent Research Study</h3><span>Tennessee State University, USA</span><span class="more">Supervisor: Prof. Kamrul Hasan</span><small><svg class="ic"><use href="#i-cal"/></svg>Aug – Oct 2025</small></div><i></i><div></div></div>
+      <div class="tl"><div></div><i></i><div><h3>Undergraduate Researcher, IoT Network Security</h3><span>University of Ilorin, Nigeria</span><span class="more">Supervisor: Dr. Fajemilehin Temitope</span><small><svg class="ic"><use href="#i-cal"/></svg>Dec 2023 – Sep 2024</small></div></div>
+    </div>
+
+    <div class="timeline" id="work">
+      <div class="tl"><div><h3>Course Instructor, EEE 311: Electric Circuit Theory I</h3><span>University of Ilorin, Nigeria (remote)</span><small><svg class="ic"><use href="#i-cal"/></svg>Nov 2026 – present</small></div><i></i><div></div></div>
+      <div class="tl"><div></div><i></i><div><h3>Teaching Assistant, Probability and Statistics</h3><span>Beihang University</span><small><svg class="ic"><use href="#i-cal"/></svg>Sep 2026 – present</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section" id="gallery">
+  <h2 class="title">Gallery</h2>
+  <div class="container masonry" id="grid"></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <h2 class="title">Contact me</h2>
+  <div class="container contact">
+    <a href="mailto:joshuaogunlade1@gmail.com"><svg class="ic big"><use href="#i-mail"/></svg>joshuaogunlade1@gmail.com</a>
+    <span><svg class="ic big"><use href="#i-pin"/></svg>Hangzhou, China</span>
+    <a href="mailto:joshuaogunlade1@gmail.com" class="button">Send message <svg class="ic"><use href="#i-send"/></svg></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container foot">
+    <span>© <span id="yr">2026</span> Joshua Ogunlade</span>
+    <nav class="foot-links"><a href="https://jorshuare.github.io/josh-dev/">Blog</a><a href="https://github.com/Jorshuare">GitHub</a><a href="https://www.linkedin.com/in/joshogunlade">LinkedIn</a></nav>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-x" id="lbx" aria-label="Close">×</button>
+  <button class="lb-nav prev" id="lbp" aria-label="Previous photo">‹</button>
+  <figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+  <button class="lb-nav next" id="lbn" aria-label="Next photo">›</button>
+</div>
+
+<script src="assets/js/gallery.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
